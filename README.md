@@ -18,3 +18,9 @@ Este repositorio contiene los ejercicios del Apartado 2.1 de la Lección 2, organ
 |----|-----------|-----|
 | 1 | Mayúsculas y guiones | v1.0-ejer1-guiones |
 | 2 | Nombre formateado | v1.0-ejer2-nombre |
+##  Ejercicios de Booleanos
+
+| N | Ejercicio | Tag |
+|----|-----------|-----|
+| 1 | Comparación | v1.0-ejer1-booleanos-comp |
+| 2 | Lógica booleana | v1.0-ejer2-booleanos-logica |
