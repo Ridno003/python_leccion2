@@ -1,20 +1,20 @@
-# ?? Ejercicios de la Lección 2: Tipos Simples en Python
+#  Ejercicios de la LecciÃ³n 2: Tipos Simples en Python
 
-Este repositorio contiene los ejercicios del Apartado 2.1 de la Lección 2, organizados por tipo de dato y versionados con Git.
+Este repositorio contiene los ejercicios del Apartado 2.1 de la LecciÃ³n 2, organizados por tipo de dato y versionados con Git.
 
-## ?? Ejercicios de Números
+# Ejercicios de NÃºmeros
 
 | N | Ejercicio | Tag |
 |----|-----------|-----|
-| 0 | Perímetro y área de rectángulo | v1.0-ejer0-rectangulo |
+| 0 | PerÃ­metro y Ã¡rea de rectÃ¡ngulo | v1.0-ejer0-rectangulo |
 | 1 | Hipotenusa | v1.0-ejer1-hipotenusa |
-| 2 | Operaciones básicas | v1.0-ejer2-operaciones |
+| 2 | Operaciones bÃ¡sicas | v1.0-ejer2-operaciones |
 | 3 | Fahrenheit a Celsius | v1.0-ejer3-temp |
-| 4 | Media de tres números | v1.0-ejer4-media |
+| 4 | Media de tres nÃºmeros | v1.0-ejer4-media |
 
-##  Ejercicios de Cadenas
+#  Ejercicios de Cadenas
 
 | N | Ejercicio | Tag |
 |----|-----------|-----|
-| 1 | Mayúsculas y guiones | v1.0-ejer1-guiones |
+| 1 | MayÃºsculas y guiones | v1.0-ejer1-guiones |
 | 2 | Nombre formateado | v1.0-ejer2-nombre |
